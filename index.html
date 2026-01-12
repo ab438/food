@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feana</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/Mediaquery.css">
+</head>
+<body>
+    <nav class="navbar fixed-top navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">Feana</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Menu</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="">About</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="">Book Table</a>
+                </li>
+            </ul>
+            <div>
+                <button class="btn btn-outline-success rounded-pill" type="submit">Order Online</button>
+            </div>
+            </div>
+        </div>
+    </nav>
+    <header>
+        <div class="container">
+              <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <h1>Fast Food Restaurant</h1>
+                    <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad <br> mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, <br> sunt repellat dolore, iste magni quos nihil ducimus libero ipsam.</p>
+                    <button class="btn btn-outline-success rounded-pill" type="submit">Order Now</button>
+                </div>
+                <div class="carousel-item">
+                    <h1>Fast Food Restaurant</h1>
+                    <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad <br> mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, <br> sunt repellat dolore, iste magni quos nihil ducimus libero ipsam.</p>
+                    <button class="btn btn-outline-success rounded-pill" type="submit">Order Now</button>
+                </div>
+                <div class="carousel-item">
+                    <h1>Fast Food Restaurant</h1>
+                    <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad <br> mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, <br> sunt repellat dolore, iste magni quos nihil ducimus libero ipsam.</p>
+                    <button class="btn btn-outline-success rounded-pill" type="submit">Order Now</button>
+                </div>
+            </div>
+        </div>
+        </div>
+    </header>
+    <section id="ourmenu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inner-1">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <img src="images/o1 (1).jpg" class="w-50 rounded-pill" alt="">
+                                </div>
+                                <div class="col-md-6">
+                                    <h3>Tasty Tawsday</h3>
+                                    <p>20% <span>Off</span></p>
+                                    <button class="btn btn-outline-success rounded-pill" type="submit">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="inner-2">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <img src="images/o2.jpg" class="w-50 rounded-pill" alt="">
+                                </div>
+                                <div class="col-md-6">
+                                     <h3>Pizza Days</h3>
+                                    <p>15% <span>Off</span></p>
+                                    <button class="btn btn-outline-success rounded-pill" type="submit">Order Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="Nav-Taps">
+        <h2>Our Menu</h2>
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="all-tab" data-bs-toggle="tab" data-bs-target="#all-tab-pane" type="button" role="tab" aria-controls="all-tab-pane" aria-selected="true">All</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="burger-tab" data-bs-toggle="tab" data-bs-target="#burger-tab-pane" type="button" role="tab" aria-controls="burger-tab-pane" aria-selected="false">Burger</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pizza-tab" data-bs-toggle="tab" data-bs-target="#pizza-tab-pane" type="button" role="tab" aria-controls="pizza-tab-pane" aria-selected="false">Pizza</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="pasta-tab" data-bs-toggle="tab" data-bs-target="#pasta-tab-pane" type="button" role="tab" aria-controls="pasta-tab-pane" aria-selected="false">Pasta</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="fries-tab" data-bs-toggle="tab" data-bs-target="#fries-tab-pane" type="button" role="tab" aria-controls="fries-tab-pane" aria-selected="false">Fries</button>
+        </li>
+        </ul>
+        <div class="tab-content" id="myTabContent">
+        <div class="tab-pane fade show active" id="all-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+            <div class="container my-5">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-1">
+                                <img src="images/f1.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-2">
+                                <img src="images/f2.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f3.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f4.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f5.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f6.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f7.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f8.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f9.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="burger-tab-pane" role="tabpanel" aria-labelledby="burger-tab" tabindex="0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-2">
+                                <img src="images/f2.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            </div>
+            <div class="col-md-4">
+                <div class="inner">
+                    <div class="img-3">
+                        <img src="images/f7.png" class="w-50" alt="">
+                    </div>
+                    <div class="text-1">
+                        <h4>Delicious Pizza</h4>
+                        <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                        <div class="container">
+                            <div class="row">
+                                <span>20$</span>
+                                <i class="fa-solid fa-shop"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="inner">
+                    <div class="img-3">
+                        <img src="images/f8.png" class="w-50" alt="">
+                    </div>
+                    <div class="text-1">
+                        <h4>Delicious Pizza</h4>
+                        <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                        <div class="container">
+                            <div class="row">
+                                <span>20$</span>
+                                <i class="fa-solid fa-shop"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="pizza-tab-pane" role="tabpanel" aria-labelledby="pizza-tab" tabindex="0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-1">
+                                <img src="images/f1.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f3.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f6.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="pasta-tab-pane" role="tabpanel" aria-labelledby="pasta-tab" tabindex="0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f4.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f9.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tab-pane fade" id="fries-tab-pane" role="tabpanel" aria-labelledby="fries-tab" tabindex="0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="inner">
+                            <div class="img-3">
+                                <img src="images/f5.png" class="w-50" alt="">
+                            </div>
+                            <div class="text-1">
+                                <h4>Delicious Pizza</h4>
+                                <p>Veniam debitis quaerat officiis quasi <br> cupiditate quo, quisquam velit, magnam <br> voluptatem repellendus sed eaque</p>
+                                <div class="container">
+                                    <div class="row">
+                                        <span>20$</span>
+                                        <i class="fa-solid fa-shop"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <button class="btn btn-warning d-block mx-auto text-white">View More</button>
+    </div>
+    <div id="before-book">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="images/about-img.png" class="w-100" alt="">
+                </div>
+                <div class="col-md-6 text">
+                    <h3>We Are Feane</h3>
+                    <p>There are many variations of passages of Lorem Ipsum available, but the <br> majority have suffered alteration in some form, by injected humour, or <br> randomised words which don't look even slightly believable. If you are <br> going to use a passage of Lorem Ipsum, you need to be sure there isn't <br> anything embarrassing hidden in the middle of text. All</p>
+                    <button class="btn btn-warning text-white d-block me-auto">Read More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="book-table">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Book A Table</h3>
+                    <div class="form-floating mb-3 my-3">
+                        <input type="text" class="form-control" id="NameInput" placeholder="name">
+                        <label for="NameInput">Your Name</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="phone" class="form-control" id="floatingPhone" placeholder="09709703">
+                        <label for="floatingPhone">Your Phone</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                        <input type="email" class="form-control" id="floatingemail" placeholder="name@example.com">
+                        <label for="floatingemail">Your Email</label>
+                    </div>
+                    <div class="form-floating mb-3">
+                    <select class="form-select" id="floatingSelect" aria-label="Floating label select example">
+                        <option selected>How Many Persons?</option>
+                        <option value="1">2</option>
+                        <option value="2">3</option>
+                        <option value="3">4</option>
+                    </select>
+                    </div>
+                    <button class="btn btn-warning text-white">Book Now</button>
+                </div>
+                <div class="col-md-6">
+                    <div class="embed-map-fixed"><div class="embed-map-container"><iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=600&height=400&hl=en&q=University%20of%20Oxford&t=&z=14&ie=UTF8&iwloc=B&output=embed"></iframe><a href="https://classicjoy.games" style="font-size:2px!important;color:gray!important;position:absolute;bottom:0;left:0;z-index:1;max-height:1px;overflow:hidden">Retro Games Online</a></div><style>.embed-map-fixed{position:relative;text-align:right;width:600px;height:400px;}.embed-map-container{overflow:hidden;background:none!important;width:600px;height:400px;}.embed-map-frame{width:600px!important;height:400px!important;}</style></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h3>Contact Me</h3>
+                    <h4>Location</h4>
+                    <h5>demo@gmail.com</h5>
+                </div>
+                <div class="col-md-4">
+                    <h3>Feana</h3>
+                    <p>Necessary, making this the first true generator <br> on the Internet. It uses a dictionary of over 200 <br> Latin words, combined with</p>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div class="col-md-4">
+                    <h3>Opening New Hours</h3>
+                    <span>Everyday</span>
+                    <span>10.00 Am -10.00 Pm</span>
+                </div>
+                <p class="text-center">© 2026 All Rights Reserved By Free Html Templates</p>
+                <p class="text-center">© Distributed By ThemeWagon</p>
+            </div>
+        </div>
+    </div>
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>

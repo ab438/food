@@ -1,0 +1,51 @@
+@media screen and (min-width:640px) {
+    body{
+        overflow-x: hidden;
+    }
+    #ourmenu .container .row .col-md-6 .inner-1{
+        margin: auto;
+    }
+    .carousel-indicators {
+         left: -1010px;
+    }
+    #ourmenu .container .row .col-md-6{
+    text-align: left;
+    margin-top: 0px;
+    display: block;
+    }
+    #footer{
+        min-height: 60vh;
+    }
+    header .container h1{
+        font-size: 56px;
+    }
+    header .container p{
+        font-size: 14px;
+    }
+    .carousel-indicators{
+        margin-left: 15%;
+    }
+    .navbar-brand{
+        font-size: 32px;
+    }
+    #before-book{
+        min-height:67vh;
+    }
+}
+@media screen and (min-width:768px) {
+    .carousel-indicators {
+        margin-left: 88%;
+    }
+    #ourmenu .container .row .col-md-6 .inner-1{
+        height: 230px;
+    }
+    #ourmenu .container .row .col-md-6 .inner-2{
+        height: 230px;
+    }
+    #Nav-Taps .tab-content .container .row .col-md-4 .inner{
+        height: 465px;
+    }
+    #Nav-Taps .tab-content .container .row .col-md-4 .inner .img-1 img{
+        height: 141px;
+    }
+}
